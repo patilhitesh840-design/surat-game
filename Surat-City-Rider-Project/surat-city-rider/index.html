@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#08111f" />
+  <title>Surat City Rider</title>
+</head>
+<body>
+  <div id="app">
+    <div id="menu" class="screen">
+      <div class="brand">SCR <span>///</span> SURAT CITY RIDER</div>
+      <div class="hero">
+        <p class="eyebrow">GUJARAT • INDIA</p>
+        <h1>YOUR CITY.<br><em>YOUR RIDE.</em></h1>
+        <p class="sub">Explore the streets of Surat in an open-world driving experience.</p>
+        <div class="vehicle-picker">
+          <button class="vehicle selected" data-vehicle="bike">
+            <span class="vehicle-icon">🏍️</span><b>BIKE</b><small>Agile • Fast • Free</small>
+          </button>
+          <button class="vehicle" data-vehicle="bus">
+            <span class="vehicle-icon">🚌</span><b>CITY BUS</b><small>Heavy • Powerful • Big</small>
+          </button>
+        </div>
+        <button id="start" class="start">START EXPLORING <span>↗</span></button>
+        <p class="hint">WASD / ARROW KEYS TO DRIVE · MOBILE TOUCH CONTROLS</p>
+      </div>
+      <div class="menu-footer"><span>OPEN WORLD DEMO</span><span>SURAT, GJ</span></div>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-top">
+        <div class="location"><span class="live-dot"></span><div><b>SURAT, GUJARAT</b><small id="street">CITY STREETS</small></div></div>
+        <div class="speed"><strong id="speed">000</strong><small>KM/H</small></div>
+      </div>
+      <div class="hud-bottom">
+        <div class="stats"><small>DISTANCE</small><b id="distance">0.00 KM</b></div>
+        <button id="mapBtn" class="hud-button">⤢ <span>MAP VIEW</span></button>
+        <button id="exit" class="hud-button">Ⅱ <span>MENU</span></button>
+      </div>
+      <div id="mobileControls" class="mobile-controls">
+        <div class="steer">
+          <button data-control="left">◀</button><button data-control="right">▶</button>
+        </div>
+        <div class="pedals">
+          <button data-control="horn" class="horn">HORN</button>
+          <button data-control="brake" class="brake">BRAKE</button>
+          <button data-control="accelerate" class="accelerate">GO ▲</button>
+        </div>
+      </div>
+      <div class="help">WASD / ARROWS · SPACE = HORN · ESC = MENU</div>
+    </div>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
